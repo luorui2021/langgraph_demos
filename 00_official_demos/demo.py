@@ -86,7 +86,7 @@ def llm_call(state: MessagesState):
                 + state["messages"]
             )
         ],
-        "llm_calls": state["llm_calls"] + 1,
+        "llm_calls": state.get("llm_calls", 0) + 1,
     }
 
 

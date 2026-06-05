@@ -2,7 +2,7 @@
   "$schema": "https://langgra.ph/schema.json",
   "dependencies": ["."],
   "graphs": {
-    "demo_agent": "./02_langgraph_demo/demo.py:agent"
+    "demo_agent": "./00_official_demos/demo.py:agent"
   },
   "env": ".env",
   "python_version": "3.13"

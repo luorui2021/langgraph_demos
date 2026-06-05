@@ -1,5 +1,5 @@
 """
-LangGraph 多轮对话 CLI 演示程序 (Auto-Streaming 版)
+LangGraph 多轮对话 CLI 演示程序（InMemorySaver 在同一 thread_id 下持久化消息历史）
 ====================================================
 
 功能说明
@@ -89,7 +89,7 @@ SYSTEM_PROMPT = SystemMessage(content="你是一个友好的AI助手，喜欢用
 # ===========================
 # 定义 LangGraph 节点
 # ===========================
-def chat_node(state: MessagesState) -> MessagesState:
+def chat_node(state: MessagesState) -> dict:
     """调用 LLM 并返回 AI 回复消息"""
     messages = state["messages"]
     response = llm.invoke(messages)
